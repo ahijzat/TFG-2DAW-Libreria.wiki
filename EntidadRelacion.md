@@ -2,11 +2,7 @@
 
 ## Tablas
 
-- roles
-- users
-- games
-- scores
-- game_sessions
-- achievements
-- user_achievements
-- friends
+- rol
+- usuario
+- libro
+- prestamo
