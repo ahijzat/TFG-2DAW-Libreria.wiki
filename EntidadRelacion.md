@@ -6,3 +6,5 @@
 - usuario
 - libro
 - prestamo
+- compra
+- multa
