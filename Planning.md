@@ -1,3 +1,3 @@
 |Titulo|Descripcion|Estado|
 |:---|:---:|---:|
-|Tarea 1|Descripcion de la tarea|En proceso|
+|Anteproyecto|Realizar el anteproyecto para poder tener todo organizado en la pagina|En proceso|
